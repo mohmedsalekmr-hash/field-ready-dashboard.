@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Field Ready – لوحة المشروع</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f4f5f8,#0f1320);--card:light-dark(#fff,#171c2c);--ink:light-dark(#141a2b,#e9ecf4);--mute:light-dark(#5b6378,#a3abc0);--line:light-dark(#e2e5ec,#2a3147);--blue:#253C80;--blueInk:light-dark(#253C80,#9db2f0);--yel:#FAB62D;--ok:light-dark(#1d7a46,#5fd08f);--wip:light-dark(#9a6500,#FAB62D);--todo:light-dark(#8a90a0,#7d8498);--bad:light-dark(#b42318,#ff8a7a)}
@@ -53,7 +52,7 @@ button{font:inherit;color:inherit}
 <style>
 .gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 8px}
 .gal button{flex:none;width:min(78vw,420px);scroll-snap-align:start;border:0;padding:0;background:none;cursor:pointer;text-align:start}
-.gal img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:12px;display:block;background:var(--line)}
+.gal img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;display:block;background:var(--line)}
 .gal span{display:block;font-size:13px;color:var(--mute);margin-top:4px}
 .galnav{display:flex;gap:8px}
 .galnav button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:18px}
@@ -66,7 +65,6 @@ button{font:inherit;color:inherit}
 
 <style>
 .steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
-:lang(fr) .steps small{overflow-wrap:anywhere}
 .steps button{border:0;background:none;padding:0;cursor:pointer;text-align:center}
 .seg{height:10px;border-radius:5px;background:var(--line);overflow:hidden;display:block}
 .seg i{display:block;height:100%;background:var(--yel)}
@@ -206,35 +204,35 @@ th{font-weight:500;color:var(--mute);font-size:13px}
 <script>
 {
 const T={
-ar:{lang:'Français',top:'Field Ready · النفط والغاز',upd:'آخر تحديث: ',ok:'منجز',wip:'جارٍ',todo:'لم يبدأ',onTrack:'على المسار',late:'متأخر',day:'اليوم',of:'من',due:'التسليم',now:'العمل الآن: ',gal:'ما بنيناه حتى اليوم',ph:'المراحل',mx:'السيناريوهات العشرة',done1:'منجز',oil:'نفط',gas:'غاز',ppe:'معدات',leg:'أزرق: منجز · أصفر: جارٍ · فارغ: لم يبدأ. اضغط أي مربع.',didT:'أنجزنا',leftT:'ما ينقص',seeAll:'عرض الكل',vidT:'الفيديو',noVid:'الفيديو الكامل لحريق المضخة: قريبًا',openVid:'مشاهدة الفيديو',more:'التفاصيل الكاملة',back:'→ الخلاصة',
+ar:{lang:'Français',top:'Field Ready · النفط والغاز',upd:'آخر تحديث: ',ok:'منجز',wip:'جارٍ',todo:'لم يبدأ',onTrack:'على المسار',late:'متأخر',day:'اليوم',of:'من',due:'التسليم',now:'العمل الآن: ',gal:'ما بنيناه حتى اليوم',ph:'المراحل',mx:'السيناريوهات العشرة',done1:'منجز',oil:'نفط',gas:'غاز',ppe:'معدات',leg:'أزرق: منجز · أصفر: جارٍ · فارغ: لم يبدأ. اضغط أي مربع.',didT:'أنجزنا',leftT:'ما ينقص',seeAll:'عرض الكل',vidT:'الفيديو',noVid:'الفيديو الكامل لحريق المضخة: قريبًا',openVid:'مشاهدة الفيديو',more:'التفاصيل الكاملة',back:'← الخلاصة',
 tTitle:'Field Ready – صفحة الفريق',nav:['المهام','السيناريوهات','الحالات غير المتوقعة','الجدول','المصادر','المنهج','السجل'],
 wT:'مهام الأسبوع',wSub:'نخطط كل أسبوع ونفصّل 3 أيام. كل يوم: مهمة صعبة واحدة أولًا، ثم متوسطة وسهلة. آخر يوم احتياطي.',h:'صعب',m:'متوسط',e:'سهل',me:'Claude',you:'محمد',us:'معًا',rough:'خطة عامة',today:'اليوم',wdone:'منجزة هذا الأسبوع',
 scT:'السيناريوهات',scSub:'اضغط أي سيناريو لترى ورقته. الخطوات التفصيلية تُكتب في سكريبت كل سيناريو.',
-f1:'الفكرة الأساسية',f2:'المكان',f3:'دور المتدرب',f5:'ماذا يحدث',f6:'الخطوات ومصادرها',f7:'الحالات غير المتوقعة',f10:'المصادر',pend:'تُكتب في السكريبت التفصيلي.',status:'الحالة',
+f1:'الفكرة الأساسية',f2:'المكان',f3:'دور المتدرب',f5:'ماذا يحدث',f6:'الخطوات ومصادرها',f7:'الحالات غير المتوقعة',f10:'المصادر',pend:'تُكتب في السكريبت التفصيلي.',fC:'أخطاء خطيرة (رسوب فوري)',fK:'معيار النجاح',fO:'الأشياء في البيئة',status:'الحالة',
 bT:'الحالات غير المتوقعة',bSub:'لا تدخل المحاكاة إلا إذا وجدنا مصدرًا رسميًا للتصرف الصحيح.',b1:'الحالة',b2:'السيناريوهات',b3:'التصرف الصحيح (مبدئي)',b4:'المصدر',tbd:'يُحدَّد',
-pT:'الجدول الشهري',pSub:'من 16 ديسمبر 2026 إلى 14 يناير 2027.',sbT:'قاعدة المصادر',sbSub:'المصادر المجانية أولًا: نعتمد عليها في خطوات المتدرب. المدفوعة مرجع عام للمهندسين.',s1:'المصدر',s3:'ماذا يغطي',s4:'السيناريوهات',s5:'الوصول',free:'مجاني',paid:'مدفوع',
+pT:'الجدول الشهري',pSub:'من 16/12/2026 إلى 14/1/2027.',sbT:'قاعدة المصادر',sbSub:'المصادر المجانية أولًا: نعتمد عليها في خطوات المتدرب. المدفوعة مرجع عام للمهندسين.',s1:'المصدر',s3:'ماذا يغطي',s4:'السيناريوهات',s5:'الوصول',free:'مجاني',paid:'مدفوع',
 mT:'المنهج',whyT:'لماذا نُدرّب على الحالات غير المتوقعة',lT:'سجل التحديثات',phDone:'أُنجز',phLeft:'بقي',weight:'وزن المرحلة'},
 fr:{lang:'العربية',top:'Field Ready · Pétrole & Gaz',upd:'Mise à jour : ',ok:'Terminé',wip:'En cours',todo:'À faire',onTrack:'Dans les temps',late:'En retard',day:'Jour',of:'sur',due:'Livraison',now:'En cours : ',gal:'Ce que nous avons construit',ph:'Phases',mx:'Les 10 scénarios',done1:'terminé',oil:'Pétrole',gas:'Gaz',ppe:'EPI',leg:'Bleu : terminé · Jaune : en cours · Vide : à faire. Touchez une case.',didT:'Réalisé',leftT:'Reste à faire',seeAll:'Tout voir',vidT:'Vidéo',noVid:'Vidéo complète du feu de pompe : bientôt',openVid:'Voir la vidéo',more:'Détails complets',back:'← Résumé',
 tTitle:'Field Ready – Page équipe',nav:['Tâches','Scénarios','Imprévus','Planning','Sources','Méthode','Journal'],
 wT:'Tâches de la semaine',wSub:'Planification hebdomadaire, détail sur 3 jours. Chaque jour : une tâche difficile d’abord, puis moyenne et facile. Dernier jour en réserve.',h:'Difficile',m:'Moyen',e:'Facile',me:'Claude',you:'Mohamed',us:'Ensemble',rough:'Plan général',today:'Aujourd’hui',wdone:'faites cette semaine',
 scT:'Scénarios',scSub:'Touchez un scénario pour voir sa fiche. Les étapes détaillées seront rédigées dans le script de chaque scénario.',
-f1:'Idée clé',f2:'Lieu',f3:'Rôle du stagiaire',f5:'Ce qui se passe',f6:'Étapes et sources',f7:'Situations imprévues',f10:'Sources',pend:'Rédigé dans le script détaillé.',status:'État',
+f1:'Idée clé',f2:'Lieu',f3:'Rôle du stagiaire',f5:'Ce qui se passe',f6:'Étapes et sources',f7:'Situations imprévues',f10:'Sources',pend:'Rédigé dans le script détaillé.',fC:'Erreurs critiques (échec immédiat)',fK:'Critère de réussite',fO:'Objets dans l’environnement',status:'État',
 bT:'Situations imprévues',bSub:'Une situation n’entre dans la simulation que si une source officielle définit la bonne réaction.',b1:'Situation',b2:'Scénarios',b3:'Bonne réaction (provisoire)',b4:'Source',tbd:'À définir',
-pT:'Planning du mois',pSub:'Du 16 décembre 2026 au 14 janvier 2027.',sbT:'Base des sources',sbSub:'Sources gratuites d’abord : elles fondent les actions du stagiaire. Les payantes servent de référence aux ingénieurs.',s1:'Source',s3:'Domaine',s4:'Scénarios',s5:'Accès',free:'Gratuit',paid:'Payant',
+pT:'Planning du mois',pSub:'Du 16/12/2026 au 14/1/2027.',sbT:'Base des sources',sbSub:'Sources gratuites d’abord : elles fondent les actions du stagiaire. Les payantes servent de référence aux ingénieurs.',s1:'Source',s3:'Domaine',s4:'Scénarios',s5:'Accès',free:'Gratuit',paid:'Payant',
 mT:'Méthode',whyT:'Pourquoi former aux situations imprévues',lT:'Journal',phDone:'Fait',phLeft:'Reste',weight:'Poids de la phase'}
 };
 
 const D={
-updated:{ar:'16 ديسمبر 2026 · 22:15',fr:'16 décembre 2026 · 22h15'},
+updated:{ar:'17/12/2026',fr:'17/12/2026'},
 start:'2026-12-16',end:'2027-01-14',late:false,
 nowPhase:{ar:'البيئة',fr:'Environnement'},
 phases:[
- {k:'env',ar:'البيئة',fr:'Environnement',sfr:'Environ.',w:20,d:70,done:[{ar:'المباني والطرق والكهرباء',fr:'Bâtiments, routes, électricité'},{ar:'شبكة مياه الإطفاء و14 صنبورًا بالحجم الحقيقي',fr:'Réseau d’eau incendie et 14 poteaux à taille réelle'},{ar:'منطقة الغاز: خزانا LPG ومخزن القوارير',fr:'Zone gaz : 2 réservoirs GPL et dépôt de bouteilles'},{ar:'نقاط الإطفاء والإيقاف الطارئ وكواشف الغاز',fr:'Points incendie, arrêts d’urgence, détecteurs de gaz'}],left:[{ar:'غرفة معدات السلامة',fr:'Vestiaire des EPI'},{ar:'الأشياء الناقصة للسيناريوهات الجديدة',fr:'Objets manquants pour les nouveaux scénarios'},{ar:'الأصوات الحقيقية',fr:'Voix et sons réels'}]},
+ {k:'env',ar:'البيئة',fr:'Environnement',w:20,d:70,done:[{ar:'المباني والطرق والكهرباء',fr:'Bâtiments, routes, électricité'},{ar:'شبكة مياه الإطفاء و14 صنبورًا بالحجم الحقيقي',fr:'Réseau d’eau incendie et 14 poteaux à taille réelle'},{ar:'منطقة الغاز: خزانا LPG ومخزن القوارير',fr:'Zone gaz : 2 réservoirs GPL et dépôt de bouteilles'},{ar:'نقاط الإطفاء والإيقاف الطارئ وكواشف الغاز',fr:'Points incendie, arrêts d’urgence, détecteurs de gaz'}],left:[{ar:'غرفة معدات السلامة',fr:'Vestiaire des EPI'},{ar:'الأشياء الناقصة للسيناريوهات الجديدة',fr:'Objets manquants pour les nouveaux scénarios'},{ar:'الأصوات الحقيقية',fr:'Voix et sons réels'}]},
  {k:'scen',ar:'السيناريوهات',fr:'Scénarios',w:30,d:10,done:[{ar:'N1 حريق المضخة',fr:'N1 feu de pompe'},{ar:'وصف قصير للسيناريوهات العشرة',fr:'Description courte des 10 scénarios'}],left:[{ar:'9 سيناريوهات: N2–N4، G1–G4، PPE-O، PPE-G',fr:'9 scénarios : N2–N4, G1–G4, PPE-O, PPE-G'}]},
  {k:'bad',ar:'الطوارئ غير المتوقعة',fr:'Imprévus',w:20,d:0,done:[],left:[{ar:'بناء الحالات غير المتوقعة في كل السيناريوهات',fr:'Construire les situations imprévues dans tous les scénarios'}]},
  {k:'ai',ar:'الذكاء الاصطناعي',fr:'IA',w:10,d:0,done:[],left:[{ar:'تقرير ذكي بعد التدريب',fr:'Rapport intelligent après l’exercice'},{ar:'مكالمة طوارئ ذكية',fr:'Appel d’urgence intelligent'}]},
- {k:'perf',ar:'الأداء',fr:'Performance',sfr:'Perf.',w:10,d:0,done:[{ar:'الأداء الحالي ضمن حدود Quest 3',fr:'Performance actuelle dans les limites du Quest 3'}],left:[{ar:'تنظيف المعدات والكود غير المستعمل',fr:'Retirer les objets et le code inutiles'},{ar:'فحص أسبوعي في النظارة',fr:'Test hebdomadaire dans le casque'}]},
- {k:'ux',ar:'تجربة المستخدم',fr:'Expérience',sfr:'UX',w:10,d:30,done:[{ar:'واجهة زجاجية جديدة واضحة',fr:'Nouvelle interface « verre » lisible'},{ar:'قفازات وطفاية ومكالمة طوارئ تعمل باليدين',fr:'Gants, extincteur et appel d’urgence à la main'}],left:[{ar:'بطاقة البداية والنتيجة بالتصميم الجديد',fr:'Cartes de départ et de résultat au nouveau style'},{ar:'إصلاح الأخطاء الصغيرة',fr:'Corriger les petits bugs'}]}
+ {k:'perf',ar:'الأداء',fr:'Performance',w:10,d:0,done:[{ar:'الأداء الحالي ضمن حدود Quest 3',fr:'Performance actuelle dans les limites du Quest 3'}],left:[{ar:'تنظيف المعدات والكود غير المستعمل',fr:'Retirer les objets et le code inutiles'},{ar:'فحص أسبوعي في النظارة',fr:'Test hebdomadaire dans le casque'}]},
+ {k:'ux',ar:'تجربة المستخدم',fr:'Expérience',w:10,d:30,done:[{ar:'واجهة زجاجية جديدة واضحة',fr:'Nouvelle interface « verre » lisible'},{ar:'قفازات وطفاية ومكالمة طوارئ تعمل باليدين',fr:'Gants, extincteur et appel d’urgence à la main'}],left:[{ar:'بطاقة البداية والنتيجة بالتصميم الجديد',fr:'Cartes de départ et de résultat au nouveau style'},{ar:'إصلاح الأخطاء الصغيرة',fr:'Corriger les petits bugs'}]}
 ],
 gal:[
  {f:'img/top.jpg',ar:'الموقع من الأعلى: منطقة النفط ومنطقة الغاز',fr:'Le site vu du dessus : zone pétrole et zone gaz'},
@@ -252,14 +250,14 @@ gal:[
  {f:'img/aerial_sw.jpg',ar:'منظر جوي من الجهة الأخرى',fr:'Vue aérienne de l’autre côté'}
 ],
 week:[
- {date:'2026-12-16',d:{ar:'الأربعاء 16',fr:'Mer. 16'},items:[{lv:'h',w:'me',s:'ok',ar:'قاعدة المصادر: 25 مصدرًا رسميًا',fr:'Base des sources : 25 sources officielles'},{lv:'m',w:'me',s:'ok',ar:'وصف السيناريوهات العشرة',fr:'Description des 10 scénarios'},{lv:'m',w:'me',s:'ok',ar:'لوحة المتابعة بلغتين',fr:'Tableau de bord bilingue'},{lv:'e',w:'us',s:'ok',ar:'مراجعة خطة الشهر',fr:'Revue du plan du mois'}]},
- {date:'2026-12-17',d:{ar:'الخميس 17',fr:'Jeu. 17'},items:[{lv:'h',w:'me',s:'todo',ar:'سكريبت G2 التفصيلي بمصادره',fr:'Script détaillé G2 avec sources'},{lv:'m',w:'me',s:'todo',ar:'قائمة الأشياء ثلاثية الأبعاد للسيناريوهات العشرة',fr:'Liste des objets 3D des 10 scénarios'},{lv:'e',w:'me',s:'todo',ar:'ترتيب قاعدة المصادر',fr:'Ranger la base des sources'},{lv:'m',w:'you',s:'todo',ar:'فيديو كامل لحريق المضخة على Google Drive',fr:'Vidéo complète du feu de pompe sur Google Drive'},{lv:'e',w:'you',s:'todo',ar:'تسجيل أصوات ElevenLabs',fr:'Enregistrer les voix ElevenLabs'}]},
- {date:'2026-12-18',d:{ar:'الجمعة 18',fr:'Ven. 18'},items:[{lv:'h',w:'me',s:'todo',ar:'غرفة معدات السلامة في البيئة',fr:'Vestiaire des EPI dans l’environnement'},{lv:'m',w:'me',s:'todo',ar:'إدخال الأصوات في المشروع',fr:'Intégrer les voix'},{lv:'e',w:'me',s:'todo',ar:'تحديث اللوحة والصور',fr:'Mettre à jour le tableau et les images'},{lv:'e',w:'you',s:'todo',ar:'تنزيل النماذج الناقصة',fr:'Télécharger les modèles manquants'}]},
- {date:'2026-12-19',d:{ar:'السبت 19',fr:'Sam. 19'},items:[{lv:'h',w:'me',s:'todo',ar:'سكريبت PPE-O و PPE-G',fr:'Scripts PPE-O et PPE-G'},{lv:'m',w:'me',s:'todo',ar:'تركيب النماذج الجديدة بمقاساتها الحقيقية',fr:'Placer les nouveaux modèles à taille réelle'},{lv:'e',w:'me',s:'todo',ar:'فحص التداخل والأداء',fr:'Contrôle des collisions et performance'},{lv:'m',w:'you',s:'todo',ar:'مراجعة سكريبت G2',fr:'Relire le script G2'}]},
- {date:'2026-12-20',rough:true,d:{ar:'الأحد 20',fr:'Dim. 20'},items:[{lv:'h',w:'me',s:'todo',ar:'بناء محاكاة اختيار المعدات',fr:'Construire la simulation du choix des EPI'}]},
- {date:'2026-12-21',rough:true,d:{ar:'الاثنين 21',fr:'Lun. 21'},items:[{lv:'h',w:'me',s:'todo',ar:'إكمال محاكاة اختيار المعدات',fr:'Terminer la simulation des EPI'},{lv:'m',w:'me',s:'todo',ar:'سكريبت G1',fr:'Script G1'}]},
- {date:'2026-12-22',rough:true,d:{ar:'الثلاثاء 22',fr:'Mar. 22'},items:[{lv:'h',w:'me',s:'todo',ar:'بناء سيناريو G2',fr:'Construire le scénario G2'}]},
- {date:'2026-12-23',rough:true,d:{ar:'الأربعاء 23',fr:'Mer. 23'},items:[{lv:'m',w:'us',s:'todo',ar:'يوم احتياطي: تجربة في النظارة، فحص الأداء، مراجعة الأسبوع',fr:'Réserve : essai au casque, performance, bilan de la semaine'}]}
+ {date:'2026-12-16',d:{ar:'الأربعاء 16/12',fr:'Mer. 16/12'},items:[{lv:'h',w:'me',s:'ok',ar:'قاعدة المصادر: 25 مصدرًا رسميًا',fr:'Base des sources : 25 sources officielles'},{lv:'m',w:'me',s:'ok',ar:'وصف السيناريوهات العشرة',fr:'Description des 10 scénarios'},{lv:'m',w:'me',s:'ok',ar:'لوحة المتابعة بلغتين',fr:'Tableau de bord bilingue'},{lv:'e',w:'us',s:'ok',ar:'مراجعة خطة الشهر',fr:'Revue du plan du mois'}]},
+ {date:'2026-12-17',d:{ar:'الخميس 17/12',fr:'Jeu. 17/12'},items:[{lv:'h',w:'me',s:'ok',ar:'سكريبت G2 التفصيلي بمصادره',fr:'Script détaillé G2 avec sources'},{lv:'m',w:'me',s:'todo',ar:'قائمة الأشياء ثلاثية الأبعاد للسيناريوهات العشرة',fr:'Liste des objets 3D des 10 scénarios'},{lv:'e',w:'me',s:'todo',ar:'ترتيب قاعدة المصادر',fr:'Ranger la base des sources'},{lv:'m',w:'you',s:'todo',ar:'فيديو كامل لحريق المضخة على Google Drive',fr:'Vidéo complète du feu de pompe sur Google Drive'},{lv:'e',w:'you',s:'todo',ar:'تسجيل أصوات ElevenLabs',fr:'Enregistrer les voix ElevenLabs'}]},
+ {date:'2026-12-18',d:{ar:'الجمعة 18/12',fr:'Ven. 18/12'},items:[{lv:'h',w:'me',s:'todo',ar:'غرفة معدات السلامة في البيئة',fr:'Vestiaire des EPI dans l’environnement'},{lv:'m',w:'me',s:'todo',ar:'إدخال الأصوات في المشروع',fr:'Intégrer les voix'},{lv:'e',w:'me',s:'todo',ar:'تحديث اللوحة والصور',fr:'Mettre à jour le tableau et les images'},{lv:'e',w:'you',s:'todo',ar:'تنزيل النماذج الناقصة',fr:'Télécharger les modèles manquants'}]},
+ {date:'2026-12-19',d:{ar:'السبت 19/12',fr:'Sam. 19/12'},items:[{lv:'h',w:'me',s:'todo',ar:'سكريبت PPE-O و PPE-G',fr:'Scripts PPE-O et PPE-G'},{lv:'m',w:'me',s:'todo',ar:'تركيب النماذج الجديدة بمقاساتها الحقيقية',fr:'Placer les nouveaux modèles à taille réelle'},{lv:'e',w:'me',s:'todo',ar:'فحص التداخل والأداء',fr:'Contrôle des collisions et performance'},{lv:'m',w:'you',s:'todo',ar:'مراجعة سكريبت G2',fr:'Relire le script G2'}]},
+ {date:'2026-12-20',rough:true,d:{ar:'الأحد 20/12',fr:'Dim. 20/12'},items:[{lv:'h',w:'me',s:'todo',ar:'بناء محاكاة اختيار المعدات',fr:'Construire la simulation du choix des EPI'}]},
+ {date:'2026-12-21',rough:true,d:{ar:'الاثنين 21/12',fr:'Lun. 21/12'},items:[{lv:'h',w:'me',s:'todo',ar:'إكمال محاكاة اختيار المعدات',fr:'Terminer la simulation des EPI'},{lv:'m',w:'me',s:'todo',ar:'سكريبت G1',fr:'Script G1'}]},
+ {date:'2026-12-22',rough:true,d:{ar:'الثلاثاء 22/12',fr:'Mar. 22/12'},items:[{lv:'h',w:'me',s:'todo',ar:'بناء سيناريو G2',fr:'Construire le scénario G2'}]},
+ {date:'2026-12-23',rough:true,d:{ar:'الأربعاء 23/12',fr:'Mer. 23/12'},items:[{lv:'m',w:'us',s:'todo',ar:'يوم احتياطي: تجربة في النظارة، فحص الأداء، مراجعة الأسبوع',fr:'Réserve : essai au casque, performance, bilan de la semaine'}]}
 ],
 srcs:[
  {k:'OSHA-157',n:'OSHA 29 CFR 1910.157',o:'OSHA (USA)',u:'https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.157',sc:'N1 · N2 · N3 · G4',v:'free',ar:'الطفايات المحمولة: تدريب العاملين على استعمالها ومخاطر إطفاء الحرائق في بدايتها، وفحصها.',fr:'Extincteurs portatifs : formation à leur usage et aux risques des feux naissants, inspection.'},
@@ -275,8 +273,10 @@ srcs:[
  {k:'EI19',n:'EI Model Code Part 19 (2023)',o:'Energy Institute (UK)',u:'https://www.energyinst.org/technical/publications/topics/process-safety/model-code-of-safe-practice-part-19-fire-precautions-at-petroleum-refineries-and-bulk-storage-installations',sc:'N1 · N2 · N3 · N4',v:'paid',ar:'احتياطات الحريق في المصافي ومستودعات التخزين، ومنها الاستجابة للحريق.',fr:'Précautions incendie en raffinerie et dépôt, dont la réponse à l’incendie.'},
  {k:'EI-RACK',n:'EI – Road tanker loading racks (2016)',o:'Energy Institute (UK)',u:'https://www.energyinst.org/?a=190788',sc:'N2',v:'free',ar:'تصرفات سائق الشاحنة في الطوارئ على منصة التعبئة: الإنذار، الإيقاف الطارئ، الحريق.',fr:'Actions d’urgence du chauffeur au poste de chargement : alarme, arrêt d’urgence, incendie.'},
  {k:'ONT-647',n:'Ontario Guidance Note 6-47',o:'Ontario (Canada)',u:'https://www.ontario.ca/document/firefighter-guidance-notes/6-47-fire-fighting-hazards-during-liquified-petroleum-gas-andor',sc:'G2 · G3',v:'free',ar:'حرائق خزانات LPG وخطر الانفجار: التبريد من أبعد مسافة، عدم رش صمامات الأمان، علامات الانسحاب.',fr:'Feux de réservoirs GPL et BLEVE : refroidir à distance, ne pas arroser les soupapes, signes de repli.'},
- {k:'NIOSH',n:'NIOSH 99-129',o:'NIOSH / CDC (USA)',u:'https://www.cdc.gov/niosh/docs/99-129/default.html',sc:'G3',v:'free',ar:'تقرير حادث انفجار خزان بروبان قتل اثنين من رجال الإطفاء: دروس مستفادة.',fr:'Rapport d’un BLEVE de propane mortel pour deux pompiers : leçons tirées.'},
+ {k:'NIOSH',n:'NIOSH 99-129',o:'NIOSH / CDC (USA)',u:'https://archive.cdc.gov/www_cdc_gov/niosh/docs/99-129/default.html',sc:'G3',v:'free',ar:'تقرير حادث انفجار خزان بروبان قتل اثنين من رجال الإطفاء: دروس مستفادة.',fr:'Rapport d’un BLEVE de propane mortel pour deux pompiers : leçons tirées.'},
  {k:'RFS',n:'NSW RFS – Flammable gases',o:'NSW Rural Fire Service (Australia)',u:'https://www.rfs.nsw.gov.au/resources/publications/operational-procedures-and-guidelines/foundational/incidents-common-flammable-gases',sc:'G1 · G2',v:'free',ar:'إجراءات حوادث الغازات القابلة للاشتعال: لا يُطفأ الغاز المشتعل قبل قطع مصدره.',fr:'Incidents gaz inflammables : ne pas éteindre un gaz en feu avant d’avoir coupé la fuite.'},
+ {k:'CALOR',n:'Calor Gas – LPG fire control',o:'Calor Gas (UK)',u:'https://www.calor.co.uk/-/media/sites/greatbritain/pdfs/characteristics-and-fire-control-technical-publication.pdf',sc:'G1 · G2 · G3 · G4',v:'free',ar:'دليل شركة غاز بريطانية: التصرف في تسرّب LPG وناره. قطع الغاز أولًا، التبريد، الاقتراب من الجانب وعكس الريح.',fr:'Guide d’un fournisseur de gaz britannique : fuite et feu de GPL. Couper d’abord, refroidir, approcher par le côté et face au vent.'},
+ {k:'CSB',n:'CSB – Herrig Brothers (1998)',o:'US Chemical Safety Board',u:'https://www.csb.gov/herrig-brothers-farm-propane-tank-explosion/',sc:'G2 · G3',v:'free',ar:'تحقيق حادث حقيقي: نار من أنبوب LPG ضربت الخزان فانفجر وقتل اثنين من رجال الإطفاء. القطع تطير في كل الاتجاهات.',fr:'Enquête sur un accident réel : un feu de tuyauterie GPL a fait éclater le réservoir, deux pompiers tués. Les débris partent dans toutes les directions.'},
  {k:'HSE-CYL',n:'HSE – LPG in cylinders',o:'HSE (UK)',u:'https://eastcambs.gov.uk/sites/default/files/2024-09/Small%20scale%20use%20of%20LPG%20cyclinders%20advice%20notes.pdf',sc:'G4',v:'free',ar:'استعمال قوارير LPG: لا تحاول إطفاء حريق قارورة، أخلِ المكان لأن القارورة قد تنفجر.',fr:'Bouteilles de GPL : ne pas combattre un feu de bouteille, évacuer, risque d’éclatement.'},
  {k:'HSE-387',n:'HSE INDG387',o:'HSE (UK)',u:'https://www.hse.gov.uk/PUBNS/indg387.pdf',sc:'PPE-G',v:'free',ar:'مخاطر LPG ومنها حروق البرد، ولبس معدات تحمي من حروق البرد وإصابة العين والكهرباء الساكنة.',fr:'Risques du GPL dont les brûlures par le froid ; EPI contre froid, yeux et électricité statique.'},
  {k:'EN11612',n:'EN ISO 11612',o:'ISO / CEN',u:'https://www.fristads.com/en/product-info/product-facts/standard-facts/en-1149',sc:'PPE-O · PPE-G',v:'paid',ar:'ملابس الحماية من الحرارة واللهب.',fr:'Vêtements de protection contre la chaleur et la flamme.'},
@@ -310,11 +310,24 @@ scen:[
   start:{ar:'كاشف الغاز ينذر، وصوت تسرّب وصقيع عند وصلة. لا توجد نار.',fr:'Le détecteur sonne, sifflement et givre sur un raccord. Pas de feu.'},
   role:{ar:'عامل التشغيل في منطقة الغاز.',fr:'Opérateur de la zone gaz.'},
   g:{ar:'الغاز أثقل من الهواء ويتجمع في الأماكن المنخفضة. يمنع مصادر الاشتعال، ويعزل التسرب إن كان آمنًا، ويُخلي عكس اتجاه الريح.',fr:'Le GPL est plus lourd que l’air et s’accumule en bas. Supprimer les sources d’ignition, isoler si c’est sûr, évacuer face au vent.'}},
- {c:'G2',dm:'gas',s:'todo',src:['RFS','NFPA58','API2510A','ONT-647'],t:{ar:'نار نفّاثة من وصلة LPG',fr:'Feu torche sur raccord GPL'},z:{ar:'غاز · خزانات LPG',fr:'Gaz · réservoirs GPL'},
-  start:{ar:'نار نفّاثة تخرج من وصلة على خط LPG.',fr:'Un feu torche sort d’un raccord sur une ligne de GPL.'},
-  role:{ar:'عامل التشغيل في منطقة الغاز.',fr:'Opérateur de la zone gaz.'},
+ {c:'G2',dm:'gas',s:'wip',src:['CALOR','RFS','ONT-647','CSB','OSHA-38','NFPA58'],t:{ar:'نار نفّاثة من وصلة LPG',fr:'Feu torche sur raccord GPL'},z:{ar:'غاز · خزانات LPG',fr:'Gaz · réservoirs GPL'},
+  start:{ar:'شفة على أنبوب خروج الغاز من الخزان V-201 تسرّب، فيخرج منها لهب نفّاث أفقي مع صوت قوي. اللهب لا يلمس الخزان بعد.',fr:'La bride de sortie du réservoir V-201 fuit : un feu torche horizontal en sort avec un bruit fort. La flamme ne touche pas encore le réservoir.'},
+  role:{ar:'عامل التشغيل في منطقة الغاز، يلبس معدات الغاز الصحيحة.',fr:'Opérateur de la zone gaz, avec les bons EPI gaz.'},
   g:{ar:'لا تُطفأ النار قبل قطع الغاز، وإلا يتجمع الغاز وينفجر. العزل أولًا بزر الطوارئ، ثم تبريد ما حولها.',fr:'Ne pas éteindre avant d’avoir coupé le gaz, sinon il s’accumule et explose. Isoler d’abord par l’arrêt d’urgence, puis refroidir les alentours.'},
-  n:{ar:'الأولوية الأولى.',fr:'Priorité n° 1.'}},
+  n:{ar:'السكريبت مكتوب، بانتظار المراجعة.',fr:'Script rédigé, en attente de revue.'},
+  steps:[
+   {src:'Calor · NSW RFS · CSB',ar:'يتوقف ولا يقترب. ينظر إلى كمّ الريح، ويقف عكس الريح، بعيدًا عن مسار اللهب، وليس أمام طرفي الخزان.',fr:'S’arrêter sans approcher. Regarder la manche à air, se placer face au vent, hors de l’axe de la flamme et jamais devant les extrémités du réservoir.'},
+   {src:'OSHA 1910.38',ar:'يضغط زر إنذار الحريق في نقطة الإطفاء القريبة.',fr:'Déclencher l’alarme incendie au point incendie le plus proche.'},
+   {src:'Calor (b1) · NFPA 58',ar:'يذهب إلى زر إيقاف الغاز الطارئ البعيد عن الخزان ويضغطه لقطع الغاز.',fr:'Aller à l’arrêt d’urgence gaz, éloigné du réservoir, et l’actionner pour couper le gaz.'},
+   {src:'OSHA 1910.38',ar:'يتصل بالطوارئ ويقول: نار غاز في منطقة LPG، هل قُطع الغاز، وهل يوجد مصابون.',fr:'Appeler les secours : feu de gaz en zone GPL, gaz coupé ou non, blessés ou non.'},
+   {src:'NSW RFS · Calor (b1, b5)',ar:'لا يطفئ النار ما دام الغاز يخرج. بعد قطع الغاز يترك النار تنطفئ وحدها.',fr:'Ne pas éteindre tant que le gaz sort. Une fois le gaz coupé, laisser la flamme s’éteindre seule.'},
+   {src:'Ontario 6-47 · Calor (b3)',ar:'يشغّل رش الماء الثابت على الخزان، ويبرّد الخزان والأنابيب القريبة من اللهب من أبعد مسافة ومن الجانب. لا يوجّه الماء إلى صمام الأمان ولا إلى مكان التسرّب.',fr:'Mettre en service l’arrosage fixe du réservoir et refroidir réservoir et tuyauteries exposées, de loin et par le côté. Ne jamais arroser la soupape ni le point de fuite.'},
+   {src:'Ontario 6-47 · CSB',ar:'ينسحب فورًا إلى نقطة التجمع إذا لمس اللهب الخزان، أو ارتفع صوت صمام الأمان، أو تغيّر لون الخزان.',fr:'Se replier immédiatement au point de rassemblement si la flamme touche le réservoir, si le bruit de la soupape augmente ou si la paroi change de couleur.'},
+   {src:'OSHA 1910.38',ar:'يستقبل فريق الإطفاء ويخبرهم: هل قُطع الغاز، وهل التبريد يعمل.',fr:'Accueillir les pompiers et les informer : gaz coupé ou non, refroidissement en marche.'}
+  ],
+  crit:[{ar:'استعمال الطفاية على النار قبل قطع الغاز',fr:'Utiliser l’extincteur avant d’avoir coupé le gaz'},{ar:'الوقوف أمام طرف الخزان أو في مسار اللهب',fr:'Se tenir devant une extrémité du réservoir ou dans l’axe de la flamme'},{ar:'رش الماء على صمام الأمان',fr:'Arroser la soupape de sécurité'},{ar:'البقاء بعد ظهور علامات الخطر',fr:'Rester après les signes de danger'}],
+  okc:{ar:'ينجح إذا أنهى الخطوات بالترتيب: الإنذار، قطع الغاز، الاتصال، التبريد، بدون أي خطأ خطير.',fr:'Réussi si les étapes sont faites dans l’ordre (alarme, coupure, appel, refroidissement) sans aucune erreur critique.'},
+  obj:{ar:'موجود: الخزانان، شفة V-201، رشاشات الماء على الخزانات، زر إيقاف الغاز ولوحته، نقطة الإطفاء وزر الإنذار، كواشف الغاز، كمّ الريح. ينقص: لهب نفّاث أفقي، صوت التسرّب، صمام تشغيل رش الماء ولوحته، ماء يخرج من الرشاشات، نقطة تجمع ولوحتها، هاتف قرب منطقة الغاز، صوت صمام الأمان، توهج الخزان، زميل افتراضي.',fr:'Existant : les 2 réservoirs, bride V-201, rampes d’arrosage, arrêt d’urgence gaz et panneau, point incendie et alarme, détecteurs, manche à air. Manquant : feu torche horizontal, bruit de fuite, vanne d’arrosage et panneau, effet d’eau, point de rassemblement, téléphone zone gaz, bruit de soupape, rougeoiement du réservoir, collègue virtuel.'}},
  {c:'G3',dm:'gas',s:'todo',src:['ONT-647','NIOSH','API2510A','NFPA58'],t:{ar:'لهب يضرب خزان LPG',fr:'Flamme sur un réservoir GPL'},z:{ar:'غاز · خزانات LPG',fr:'Gaz · réservoirs GPL'},
   start:{ar:'لهب يضرب جدار خزان LPG.',fr:'Une flamme frappe la paroi d’un réservoir de GPL.'},
   role:{ar:'عامل التشغيل في منطقة الغاز.',fr:'Opérateur de la zone gaz.'},
@@ -334,21 +347,24 @@ scen:[
 ],
 bad:[
  {s:'todo',sc:'N1 · N2',src:null,t:{ar:'الطفاية لا تعمل',fr:'Extincteur défectueux'},a:{ar:'يتركها ويأخذ طفاية أخرى أو الطفاية ذات العجلات',fr:'La poser et prendre un autre extincteur ou l’extincteur sur roues'}},
- {s:'todo',sc:'N1 · N2 · G2',src:null,t:{ar:'زر الإيقاف الطارئ لا يعمل',fr:'L’arrêt d’urgence ne fonctionne pas'},a:{ar:'زر آخر أو صمام العزل اليدوي، ثم إبلاغ غرفة التحكم',fr:'Autre arrêt d’urgence ou vanne d’isolement manuelle, puis prévenir la salle de contrôle'}},
+ {s:'todo',sc:'N1 · N2',src:null,t:{ar:'زر الإيقاف الطارئ لا يعمل',fr:'L’arrêt d’urgence ne fonctionne pas'},a:{ar:'زر آخر أو صمام العزل اليدوي، ثم إبلاغ غرفة التحكم',fr:'Autre arrêt d’urgence ou vanne d’isolement manuelle, puis prévenir la salle de contrôle'}},
  {s:'todo',sc:'N1 · N2 · N3 · N4 · G1 · G2 · G3 · G4',src:null,t:{ar:'لا أحد يجيب على الهاتف',fr:'Pas de réponse au téléphone'},a:{ar:'إعادة المحاولة ثم وسيلة أخرى',fr:'Rappeler puis utiliser un autre moyen'}},
  {s:'todo',sc:'N1 · N2 · N3 · N4',src:null,t:{ar:'النار تشتعل من جديد أو في مكان آخر',fr:'Reprise de feu ou second foyer'},a:{ar:'إعادة التقييم، والإخلاء إذا تجاوزت قدرته',fr:'Réévaluer, évacuer si cela dépasse ses moyens'}},
  {s:'todo',sc:'N1 · N2',src:null,t:{ar:'الطفاية تنفد',fr:'Extincteur vide'},a:{ar:'الانسحاب والإخلاء',fr:'Se replier et évacuer'}},
- {s:'todo',sc:'G1 · G2 · G3',src:{ar:'NSW RFS · NFPA 58',fr:'NSW RFS · NFPA 58'},t:{ar:'الغاز لا يتوقف',fr:'Le gaz ne s’arrête pas'},a:{ar:'لا يُطفئ النار، يبرّد ويُخلي',fr:'Ne pas éteindre la flamme, refroidir et évacuer'}},
+ {s:'todo',sc:'G1 · G2 · G3',src:{ar:'Calor (b5) · NSW RFS',fr:'Calor (b5) · NSW RFS'},t:{ar:'زر إيقاف الغاز لا يعمل والغاز لا يتوقف',fr:'L’arrêt d’urgence gaz ne marche pas, le gaz continue'},a:{ar:'لا يُطفئ النار، يتركها تحترق، يبرّد من بعيد، ويبلّغ',fr:'Ne pas éteindre, laisser brûler, refroidir de loin et signaler'}},
+ {s:'todo',sc:'G1 · G2',src:{ar:'Calor · NSW RFS',fr:'Calor · NSW RFS'},t:{ar:'الريح تتغير نحو المتدرب',fr:'Le vent tourne vers le stagiaire'},a:{ar:'ينتقل ليبقى عكس الريح',fr:'Se déplacer pour rester face au vent'}},
+ {s:'todo',sc:'G2',src:{ar:'Calor (b1)',fr:'Calor (b1)'},t:{ar:'زميل يريد إطفاء النار بالطفاية',fr:'Un collègue veut éteindre à l’extincteur'},a:{ar:'يمنعه: لا إطفاء قبل قطع الغاز',fr:'L’en empêcher : pas d’extinction avant la coupure'}},
+ {s:'todo',sc:'G2 · G3',src:{ar:'Ontario 6-47 · CSB',fr:'Ontario 6-47 · CSB'},t:{ar:'اللهب يبدأ يلمس الخزان',fr:'La flamme commence à toucher le réservoir'},a:{ar:'انسحاب فوري إلى نقطة التجمع',fr:'Repli immédiat au point de rassemblement'}},
  {s:'todo',sc:'G3',src:{ar:'Ontario 6-47',fr:'Ontario 6-47'},t:{ar:'صوت صمام الأمان يرتفع أو لون الخزان يتغير',fr:'Le bruit de la soupape augmente ou la paroi change de couleur'},a:{ar:'انسحاب فوري',fr:'Repli immédiat'}},
  {s:'todo',sc:'PPE-O · PPE-G',src:{ar:'OSHA 1910.132(e)',fr:'OSHA 1910.132(e)'},t:{ar:'معدات حماية تالفة في الغرفة',fr:'EPI endommagé dans le vestiaire'},a:{ar:'لا يستعملها، ويختار غيرها',fr:'Ne pas l’utiliser, en prendre un autre'}}
 ],
 vids:{N1:''},
 weeks:[
- {s:'wip',d:{ar:'16 – 18 ديسمبر',fr:'16 – 18 déc.'},t:{ar:'البيئة كاملة',fr:'Environnement complet'},x:{ar:'أوراق السيناريوهات، قائمة الأشياء، غرفة معدات السلامة، الأصوات',fr:'Fiches des scénarios, liste des objets, vestiaire EPI, voix'}},
- {s:'todo',d:{ar:'19 – 24 ديسمبر',fr:'19 – 24 déc.'},t:{ar:'الأسبوع 1',fr:'Semaine 1'},x:{ar:'محاكاة اختيار معدات السلامة + سيناريو G2',fr:'Simulation du choix des EPI + scénario G2'}},
- {s:'todo',d:{ar:'25 – 31 ديسمبر',fr:'25 – 31 déc.'},t:{ar:'الأسبوع 2',fr:'Semaine 2'},x:{ar:'G1 + محرّك السيناريو المشترك + N2',fr:'G1 + moteur de scénario commun + N2'}},
- {s:'todo',d:{ar:'1 – 7 يناير',fr:'1 – 7 janv.'},t:{ar:'الأسبوع 3',fr:'Semaine 3'},x:{ar:'الحالات غير المتوقعة لكل السيناريوهات',fr:'Situations imprévues pour tous les scénarios'}},
- {s:'todo',d:{ar:'8 – 14 يناير',fr:'8 – 14 janv.'},t:{ar:'الأسبوع 4',fr:'Semaine 4'},x:{ar:'الذكاء الاصطناعي، التنظيف والأداء، تجربة المستخدم، تجربة مع أشخاص حقيقيين',fr:'IA, nettoyage et performance, expérience utilisateur, tests avec de vrais utilisateurs'}}
+ {s:'wip',d:{ar:'16/12 – 18/12',fr:'16/12 – 18/12'},t:{ar:'البيئة كاملة',fr:'Environnement complet'},x:{ar:'أوراق السيناريوهات، قائمة الأشياء، غرفة معدات السلامة، الأصوات',fr:'Fiches des scénarios, liste des objets, vestiaire EPI, voix'}},
+ {s:'todo',d:{ar:'19/12 – 24/12',fr:'19/12 – 24/12'},t:{ar:'الأسبوع 1',fr:'Semaine 1'},x:{ar:'محاكاة اختيار معدات السلامة + سيناريو G2',fr:'Simulation du choix des EPI + scénario G2'}},
+ {s:'todo',d:{ar:'25/12 – 31/12',fr:'25/12 – 31/12'},t:{ar:'الأسبوع 2',fr:'Semaine 2'},x:{ar:'G1 + محرّك السيناريو المشترك + N2',fr:'G1 + moteur de scénario commun + N2'}},
+ {s:'todo',d:{ar:'1/1 – 7/1',fr:'1/1 – 7/1'},t:{ar:'الأسبوع 3',fr:'Semaine 3'},x:{ar:'الحالات غير المتوقعة لكل السيناريوهات',fr:'Situations imprévues pour tous les scénarios'}},
+ {s:'todo',d:{ar:'8/1 – 14/1',fr:'8/1 – 14/1'},t:{ar:'الأسبوع 4',fr:'Semaine 4'},x:{ar:'الذكاء الاصطناعي، التنظيف والأداء، تجربة المستخدم، تجربة مع أشخاص حقيقيين',fr:'IA, nettoyage et performance, expérience utilisateur, tests avec de vrais utilisateurs'}}
 ],
 rules:[
  {t:{ar:'لا شيء من الخيال',fr:'Rien d’inventé'},x:{ar:'كل خطوة وكل حالة لها معيار رسمي ورقم بند.',fr:'Chaque étape et chaque situation renvoie à une norme officielle et à un article.'}},
@@ -364,13 +380,13 @@ refs:[
  {u:'https://opito.com/assets/6.ENGLISH_International_ER_Guidelines_Final-rev-0-Amendment-8_MASTER-June-2019.pdf',l:'OPITO ER Guidance',ar:'دليل OPITO العام لكفاءة الاستجابة للطوارئ في النفط والغاز.',fr:'Guide OPITO sur la compétence en intervention d’urgence dans le pétrole et le gaz.'}
 ],
 log:[
- {d:{ar:'16 ديسمبر',fr:'16 déc.'},ar:'صفحة خلاصة للمدير مناسبة للهاتف، مع صور من المحاكاة. مهام الأسبوع بالصعوبة ومن يقوم بها.',fr:'Page résumé pour le directeur adaptée au mobile, avec images de la simulation. Tâches de la semaine par difficulté et responsable.'},
- {d:{ar:'16 ديسمبر',fr:'16 déc.'},ar:'قاعدة المصادر: 25 مصدرًا رسميًا. وصف قصير لكل سيناريو من العشرة. حالتان غير متوقعتين جديدتان بمصدر.',fr:'Base des sources : 25 sources officielles. Description courte des 10 scénarios. Deux nouvelles situations imprévues sourcées.'},
- {d:{ar:'16 ديسمبر',fr:'16 déc.'},ar:'إكمال قائمة السيناريوهات: 4 نفط، 4 غاز، 2 اختيار معدات. إضافة ورقة تفصيلية لكل سيناريو للمراجعة.',fr:'Liste complète : 4 pétrole, 4 gaz, 2 choix des EPI. Ajout d’une fiche détaillée par scénario pour la revue.'},
- {d:{ar:'16 ديسمبر',fr:'16 déc.'},ar:'إضافة اللغة الفرنسية للوحة.',fr:'Ajout du français au tableau de bord.'},
- {d:{ar:'16 ديسمبر',fr:'16 déc.'},ar:'إنشاء لوحة المتابعة. اعتماد المنهج: كل سيناريو له مصدر رسمي.',fr:'Création du tableau de bord. Méthode adoptée : chaque scénario a une source officielle.'},
- {d:{ar:'16 ديسمبر',fr:'16 déc.'},ar:'البيئة: مباني، كهرباء، شبكة مياه الإطفاء، 14 صنبور حريق بالحجم الحقيقي، منطقة الغاز، نقاط الإطفاء. الاختبار الذاتي 27/27.',fr:'Environnement : bâtiments, électricité, réseau d’eau incendie, 14 poteaux à taille réelle, zone gaz, points incendie. Autotest 27/27.'},
- {d:{ar:'16 ديسمبر',fr:'16 déc.'},ar:'واجهة المستخدم بالتصميم الزجاجي الجديد.',fr:'Interface au nouveau style « verre ».'}
+ {d:{ar:'17/12',fr:'17/12'},ar:'سكريبت G2 التفصيلي: 8 خطوات بمصادرها، 4 أخطاء خطيرة، 4 حالات غير متوقعة جديدة بمصدر، وقائمة الأشياء. مصدران جديدان: Calor و CSB. التواريخ بالأرقام.',fr:'Script détaillé G2 : 8 étapes sourcées, 4 erreurs critiques, 4 nouveaux imprévus sourcés, liste des objets. Deux nouvelles sources : Calor et CSB. Dates en chiffres.'},
+ {d:{ar:'16/12',fr:'16/12'},ar:'قاعدة المصادر: 25 مصدرًا رسميًا. وصف قصير لكل سيناريو من العشرة. حالتان غير متوقعتين جديدتان بمصدر.',fr:'Base des sources : 25 sources officielles. Description courte des 10 scénarios. Deux nouvelles situations imprévues sourcées.'},
+ {d:{ar:'16/12',fr:'16/12'},ar:'إكمال قائمة السيناريوهات: 4 نفط، 4 غاز، 2 اختيار معدات. إضافة ورقة تفصيلية لكل سيناريو للمراجعة.',fr:'Liste complète : 4 pétrole, 4 gaz, 2 choix des EPI. Ajout d’une fiche détaillée par scénario pour la revue.'},
+ {d:{ar:'16/12',fr:'16/12'},ar:'إضافة اللغة الفرنسية للوحة.',fr:'Ajout du français au tableau de bord.'},
+ {d:{ar:'16/12',fr:'16/12'},ar:'إنشاء لوحة المتابعة. اعتماد المنهج: كل سيناريو له مصدر رسمي.',fr:'Création du tableau de bord. Méthode adoptée : chaque scénario a une source officielle.'},
+ {d:{ar:'16/12',fr:'16/12'},ar:'البيئة: مباني، كهرباء، شبكة مياه الإطفاء، 14 صنبور حريق بالحجم الحقيقي، منطقة الغاز، نقاط الإطفاء. الاختبار الذاتي 27/27.',fr:'Environnement : bâtiments, électricité, réseau d’eau incendie, 14 poteaux à taille réelle, zone gaz, points incendie. Autotest 27/27.'},
+ {d:{ar:'16/12',fr:'16/12'},ar:'واجهة المستخدم بالتصميم الزجاجي الجديد.',fr:'Interface au nouveau style « verre ».'}
 ]
 };
 
@@ -385,7 +401,7 @@ const P=n=>`<span dir="ltr">${n}%</span>`;
 const pd=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
 const today=new Date();today.setHours(0,0,0,0);
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
-const tot=()=>Math.round(D.phases.reduce((a,p)=>a+p.w*p.d/100,0));
+const tot0=0;const tot=()=>Math.round(D.phases.reduce((a,p)=>a+p.w*p.d/100,0));
 
 let lastFocus=null;
 const open=(title,html)=>{lastFocus=document.activeElement;$('ovT').textContent=title;$('ovB').innerHTML=html;$('ov').hidden=false;$('ovX').focus()};
@@ -398,7 +414,7 @@ const scenHTML=x=>{const t=T[L];const P2=`<span class="pend">${t.pend}</span>`;c
  <div class="fld"><b>${t.f2}</b>${esc(g(x.z))}</div>
  <div class="fld"><b>${t.f3}</b>${esc(g(x.role))}</div>
  <div class="fld"><b>${t.f1}</b>${esc(g(x.g))}</div>
- <div class="fld"><b>${t.f6}</b>${P2}</div>
+ <div class="fld"><b>${t.f6}</b>${x.steps?`<ol>${x.steps.map(s=>`<li style="margin-bottom:6px">${esc(g(s))}<br><span class="src"><span dir="ltr">${esc(s.src)}</span></span></li>`).join('')}</ol>`:P2}</div>${x.crit?`<div class="fld"><b>${t.fC}</b><ul>${x.crit.map(s=>`<li>${esc(g(s))}</li>`).join('')}</ul></div>`:''}${x.okc?`<div class="fld"><b>${t.fK}</b>${esc(g(x.okc))}</div>`:''}${x.obj?`<div class="fld"><b>${t.fO}</b>${esc(g(x.obj))}</div>`:''}
  <div class="fld"><b>${t.f7}</b>${bc.length?bc.join(' · '):P2}</div>
  <div class="fld"><b>${t.f10}</b><span class="src">${x.src.map(s=>`<span dir="ltr">${esc(sn(s))}</span>`).join('')}</span></div>
  ${v?`<p><a href="${esc(v)}" style="color:var(--blueInk);font-weight:700">${t.openVid}</a></p>`:''}`};
@@ -419,9 +435,9 @@ const render=()=>{
   $('bSub').innerHTML=`${t.day} <span dir="ltr">${dn}</span> ${t.of} <span dir="ltr">${n}</span> · ${t.due} ${L==='ar'?'14 يناير':'14 janvier'}`;
   $('bNow').textContent=t.now+g(D.nowPhase);
   $('tGal').textContent=t.gal;
-  $('gal').innerHTML=D.gal.map((x,i)=>`<button type="button" data-g="${i}"><img src="${esc(x.f.replace('img/','th/'))}" alt="${esc(g(x))}" width="640" height="400" decoding="async" loading="${i<1?'eager':'lazy'}"><span>${esc(g(x))}</span></button>`).join('');
+  $('gal').innerHTML=D.gal.map((x,i)=>`<button type="button" data-g="${i}"><img src="${esc(x.f)}" alt="${esc(g(x))}" loading="${i<2?'eager':'lazy'}"><span>${esc(g(x))}</span></button>`).join('');
   $('tPh').textContent=t.ph;
-  $('steps').innerHTML=D.phases.map(p=>`<button type="button" data-p="${p.k}" aria-label="${esc(g(p))} ${p.d}%"><span class="seg ${p.d>=100?'done':''}"><i style="width:${p.d}%"></i></span><small>${esc(L==='fr'&&p.sfr?p.sfr:g(p))}<br>${P(p.d)}</small></button>`).join('');
+  $('steps').innerHTML=D.phases.map(p=>`<button type="button" data-p="${p.k}" aria-label="${esc(g(p))} ${p.d}%"><span class="seg ${p.d>=100?'done':''}"><i style="width:${p.d}%"></i></span><small>${esc(g(p))}<br>${P(p.d)}</small></button>`).join('');
   $('tMx').textContent=t.mx;
   const nd=D.scen.filter(x=>x.s==='ok').length;$('mxCount').innerHTML=`<span dir="ltr">${nd}/${D.scen.length}</span> ${t.done1}`;
   const row=(dm,lab)=>`<span class="rl">${lab}</span>`+[0,1,2,3].map(i=>{const x=D.scen.filter(s=>s.dm===dm)[i];return x?`<button type="button" class="${x.s}" data-s="${x.c}" dir="ltr">${esc(x.c)}${x.s==='ok'?' ✓':''}</button>`:'<span></span>'}).join('');
@@ -432,10 +448,10 @@ const render=()=>{
   $('bDone').innerHTML=`<b>${t.didT}</b>${li(all('done'))}<span class="note">${t.seeAll} (<span dir="ltr">${all('done').length}</span>)</span>`;
   $('bLeft').innerHTML=`<b>${t.leftT}</b>${li(all('left'))}<span class="note">${t.seeAll} (<span dir="ltr">${all('left').length}</span>)</span>`;
   const v=D.vids.N1;
-  $('bVid').innerHTML=`<span class="th" style="background-image:url(th/n1_fire.jpg)">▶</span><span><b>${t.vidT}</b><br><span class="note">${v?t.openVid:t.noVid}</span></span>`;
+  $('bVid').innerHTML=`<span class="th" style="background-image:url(img/n1_fire.jpg)">▶</span><span><b>${t.vidT}</b><br><span class="note">${v?t.openVid:t.noVid}</span></span>`;
   $('toTeam').textContent=t.more;
  } else {
-  $('toBoss').textContent=t.back;$('tTitle').textContent=t.tTitle;$('tUpd').innerHTML=esc(t.upd+g(D.updated))+' · '+P(pct);
+  $('toBoss').textContent=t.back;$('tTitle').textContent=t.tTitle;$('tUpd').textContent=t.upd+g(D.updated)+' · '+pct+'%';
   const ids=['s-week','s-scen','s-bad','s-plan','s-src','s-method','s-log'];
   $('tLinks').innerHTML=t.nav.map((n,i)=>`<button type="button" data-go="${ids[i]}">${n}</button>`).join('');
   $('wT').textContent=t.wT;$('wSub').textContent=t.wSub;
@@ -475,7 +491,7 @@ document.addEventListener('click',e=>{
  if(b.dataset.s){const x=D.scen.find(s=>s.c===b.dataset.s);open(x.c+' · '+g(x.t),scenHTML(x));return}
  if(b.dataset.p){const p=D.phases.find(q=>q.k===b.dataset.p);const ul=a=>a.length?'<ul class="lst">'+a.map(x=>`<li>${esc(g(x))}</li>`).join('')+'</ul>':'<p class="note">—</p>';open(g(p)+' · '+p.d+'%',`<p class="note">${t.weight}: <span dir="ltr">${p.w}%</span></p><h3>${t.phDone}</h3>${ul(p.done)}<h3>${t.phLeft}</h3>${ul(p.left)}`);return}
  if(b.id==='bDone'||b.id==='bLeft'){const k=b.id==='bDone'?'done':'left';open(b.id==='bDone'?t.didT:t.leftT,D.phases.filter(p=>p[k].length).map(p=>`<h3>${esc(g(p))}</h3><ul class="lst">${p[k].map(x=>`<li>${esc(g(x))}</li>`).join('')}</ul>`).join(''));return}
- if(b.id==='bVid'){const x=D.scen.find(s=>s.c==='N1');open('N1 · '+g(x.t),scenHTML(x));return}
+ if(b.id==='bVid'){const v=D.vids.N1;if(v)window.open(v,'_blank');else{const x=D.scen.find(s=>s.c==='N1');open('N1 · '+g(x.t),scenHTML(x))}return}
  if(b.dataset.go){const s=$(b.dataset.go);if(s)s.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});return}
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('ov').hidden)close();if((e.key==='Enter'||e.key===' ')&&e.target.matches('.card[data-s]')){e.preventDefault();e.target.click()}if(e.target.closest&&e.target.closest('#gal')&&(e.key==='ArrowLeft'||e.key==='ArrowRight')){$(e.key==='ArrowLeft'?(L==='ar'?'gNext':'gPrev'):(L==='ar'?'gPrev':'gNext')).click()}});
